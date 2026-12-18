@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>沙漠绿动 - 认养你的梭梭树</title>
+    <style>
+        body { font-family: "Microsoft YaHei", sans-serif; background-color: #fdf6e3; text-align: center; padding: 20px; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: #2e7d32; }
+        .tree-status { font-size: 20px; margin: 20px 0; color: #555; }
+        .btn-adopt { background: #4caf50; color: white; border: none; padding: 15px 30px; font-size: 18px; border-radius: 50px; cursor: pointer; transition: 0.3s; }
+        .btn-adopt:hover { background: #388e3c; transform: scale(1.05); }
+        .footer { margin-top: 30px; font-size: 12px; color: #999; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌵 沙漠绿动计划</h1>
+        <p>每一棵树，都是对地球的承诺。</p >
+        
+        <div class="tree-status">
+            🌳 当前林地状态：<b>荒漠化严重</b><br>
+            💧 您的能量值：<b>150g</b>
+        </div>
+
+        <button class="btn-adopt" onclick="adoptTree()">认养一棵梭梭树 (29.9元)</button>
+        
+        <div class="footer">
+            本项目由 [你的姓名] 发起 | 助力腾格里沙漠锁边行动
+        </div>
+    </div>
+
+    <script>
+        function adoptTree() {
+            alert("感谢您的爱心！\n您已成功认养一棵梭梭树。\n我们将为您颁发电子公益证书，并将在春季为您种下。");
+            // 这里可以模拟跳转到支付或证书页面
+        }
+    </script>
+</body>
+</html>
